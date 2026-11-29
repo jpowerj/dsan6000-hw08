@@ -1,4 +1,4 @@
-# DSAN 6000 Homework 8: Distributed NLP with Spark
+# DSAN 6000 Homework 8: Distributed Machine Learning with Spark MLlib
 
 
 > \[!WARNING\] If you have cloned the repository **template** from the
@@ -219,6 +219,16 @@ processed using your Spark cluster in HW7, in this assignment you will
 make the leap from computing summary statistics to carrying out a
 full-on **Machine Learning** task in a distributed manner (using the
 same Spark cluster setup).
+
+> **Please note: The latest version of Spark that is currently
+> compatible with Spark NLP is Spark version *4.1.2* (not the 4.3.0
+> version we have been using thus far)**
+>
+> Thus, please use [**this
+> page**](https://archive.apache.org/dist/spark/spark-4.1.2/) as your
+> “go-to” link for **downloading Spark to your instances** via `wget`,
+> rather than the main Spark download page (which does *not* provide
+> version 4.1.2 as an option in the dropdown menu, sadly).
 
 - First, building on HW7, you will utilize the **Spark cluster** with
   **two worker nodes** that you created in the first part of that
