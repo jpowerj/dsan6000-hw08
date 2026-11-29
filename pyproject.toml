@@ -1,7 +1,7 @@
 [project]
 name = "dsan6000-hw08"
 version = "0.1.0"
-description = "DSAN 6000 HW8: Distributed Machine Learning with Spark MLlib and Spark NLP"
+description = "DSAN 6000 Homework 8: Distributed NLP with Spark"
 readme = "README.md"
 authors = [
     { name = "jpowerj", email = "jjacobs3@cs.stanford.edu" }

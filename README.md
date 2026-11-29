@@ -1,4 +1,4 @@
-# DSAN 6000 Homework 8: Distributed Machine Learning with Spark MLlib
+# DSAN 6000 Homework 8: Distributed NLP with Spark
 
 
 > \[!WARNING\] If you have cloned the repository **template** from the
